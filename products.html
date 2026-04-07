@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Super-Mart</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+        <script src="https://use.fontawesome.com/d79a9c14ef.js"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="icon" type="image/png" href="images/shopping-cart.png">
+        <!-- Smartsupp Live Chat script -->
+        <script type="text/javascript">
+            var _smartsupp = _smartsupp || {};
+            _smartsupp.key = 'a6d2ce1d5bff699026c18ab794daf750ec502b77';
+            window.smartsupp||(function(d) {
+            var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
+            s=d.getElementsByTagName('script')[0];c=d.createElement('script');
+            c.type='text/javascript';c.charset='utf-8';c.async=true;
+            c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
+            })(document);
+        </script>
+        <noscript>Powered by <a href="https://www.smartsupp.com" target="_blank">Smartsupp</a></noscript>
+
+    </head>
+
+    <body>
+        <!--whatsapp-->
+        <div class="whatsapp-circle">
+            <a  href="https://wa.me/254781245032?text=Hello%20I%20would%20like%20to%20know%20more%20about%20your%20school" target="_blank">
+                <i class="fa fa-whatsapp" aria-hidden="true"></i>
+            </a>
+        </div>
+        <!--end of whatsapp-->
+        <!--Navbar-->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/shopping-cart.png" alt="shopping cart" class="logo">
+                    Super-Mart
+                </a>
+
+                <!--humberger menu-->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!--end of humberger-->
+
+                <!--navbar links-->
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item" >
+                            <a class="nav-link" href="products.html">Products</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link position-relative" href="wishlist.html">
+                               <i class="fa fa-heart-o" aria-hidden="true"></i> Wishlist
+                                 <span class="badge bg-danger rounded-pill wishlist-count" id="wishlist-count">0</span>
+                            </a>
+                        </li>
+                        
+                        <li class="nav-item">
+                            <a class="nav-link position-relative" href="cart.html">
+                                <i class="fa fa-shopping-cart" aria-hidden="true"></i> Cart
+                                <span class="badge bg-danger rounded-pill cart-count" id="cart-count">0</span>
+                            </a>
+                        </li>
+
+
+                        <!--dropdown links-->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Account
+                            </a>
+
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                 <li class="dropdown-link">
+                                    <a class="dropdown-item" href="login.html">Login</a>
+                                </li>
+
+                                <li><hr class="dropdown-divider"></li>
+
+                                <li class="dropdown-link">
+                                    <a class="dropdown-item" href="register.html">Register</a>
+                                </li>
+
+                            </ul>
+                        </li>
+                        <!--end of dropdown links-->
+                    </ul>
+                </div>
+                <!--end of navbar links-->
+
+            </div>
+        </nav>
+        <!--end of navbar-->
+
+        <section class="py-5 bg-light">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="display-4 fw-bold">All Products</h2>
+                    <p class="lead text-muted">Browse our complete collection of premium products</p>
+                </div>
+                <div class="row py-5 products-filter">
+                    <div class="col-sm-3">
+                        <select class="form-control">
+                            <option value="">All Categories</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Home accessories">Home Accessories</option>
+                            <option value="Fashion">Fashion</option>
+                            <option value="luxury">Luxury</option>
+                        </select>
+                    </div>
+                     <div class="col-sm-3">
+                        <select class="form-control">
+                            <option value="">Sort by</option>
+                            <option value="Price:">Price:Low to High</option>
+                            <option value="Price:">Price:High to low</option>
+                            <option value="Rating">Rating</option>
+                            <option value="Name">Name</option>
+                        </select>
+                    </div>
+                    <div class="col-sm-6 filter">
+                            <div class="input-group">
+                                <input type="text" class="form-control" id="search input" placeholder="Search product">
+                               <button type="button" class="btn btn-outline-secondary">
+                                <i class="fa fa-search" aria-hidden="true"></i>
+                               </button>
+                            </div>    
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured-Products section-->
+         <section class="featured-products">
+            <div class="container">
+                <div class="text-center mb-4">
+                    <h3 class="display-4 fw-bold mb-4">Featured Products</h3>
+                    <p class="lead text-muted">Discover our handpicked selection of top-rated products</p>
+                </div>
+                <div class="row g-4">
+
+                    <!--product 1-->
+                    <div class="col-md-6 col-xl-3 col-lg-4 mb-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative overflow-hidden">
+                                <img src="electronis/Fridge.jpg" class="card-img" alt="A Fridge">
+                                <div class="position-absolute top-0 end-0 p-2">
+                                    <span class="badge bg-danger">New</span>
+                                </div>
+                                <div class="position-absolute top-0 start-0 p-2">
+                                    <button class="btn btn-wishlist-btn" onclick="wishlist.toggle(1, this)">
+                                        <i class="fa fa-heart-o" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <a href="#" class="product-title text-decoration-none">Fridge</a>
+                                    </h5>
+                                    <p class="product-description text-muted">Keep your food fresh and cool with our latest fridge model.</p>
+                                    <div class="product-rating mb-2">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-half" aria-hidden="true"></i>
+                                        <small class="text-muted">(4.5)</small>
+                                    </div>
+                                    <div class="product-price">Ksh.24,699</div>
+                                    <div class="mt-auto">
+                                        <button class="btn btn-add-cart" onclick="cart.additem(1)">
+                                            <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--product 2-->
+                    <div class="col-md-6 col-xl-3 col-lg-4 mb-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative overflow-hidden">
+                                <img src="luxuries/Redmi 15C.jpg" class="card-img" alt="A Fridge">
+                                <div class="position-absolute top-0 end-0 p-2">
+                                    <span class="badge bg-danger">New</span>
+                                </div>
+                                <div class="position-absolute top-0 start-0 p-2">
+                                    <button class="btn btn-wishlist-btn" onclick="wishlist.toggle(2, this)">
+                                        <i class="fa fa-heart-o" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <a href="#" class="product-title text-decoration-none">RedmiNOTE 15C</a>
+                                    </h5>
+                                    <p class="product-description text-muted">Keep yourself updated with the latest phone</p>
+                                    <div class="product-rating mb-2">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-half" aria-hidden="true"></i>
+                                        <small class="text-muted">(5.5)</small>
+                                    </div>
+                                    <div class="product-price">Ksh.13,180</div>
+                                    <div class="mt-auto">
+                                        <button class="btn btn-add-cart" onclick="cart.additem(2)">
+                                            <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--product 3-->
+                    <div class="col-md-6 col-xl-3 col-lg-4 mb-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative overflow-hidden">
+                                <img src="luxuries/Power bank.jpg" class="card-img" alt="A power bank">
+                                <div class="position-absolute top-0 end-0 p-2">
+                                    <span class="badge bg-danger">New</span>
+                                </div>
+                                <div class="position-absolute top-0 start-0 p-2">
+                                    <button class="btn btn-wishlist-btn" onclick="wishlist.toggle(3, this)">
+                                        <i class="fa fa-heart-o" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <a href="#" class="product-title text-decoration-none">Power bank</a>
+                                    </h5>
+                                    <p class="product-description text-muted">Keep your devices charged on the go with our high-capacity power bank.</p>
+                                    <div class="product-rating mb-2">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>                                
+                                        <i class="fa fa-star-half" aria-hidden="true"></i>
+                                        <small class="text-muted">(3.5)</small>
+                                    </div>
+                                    <div class="product-price">Ksh.859</div>
+                                    <div class="mt-auto">
+                                        <button class="btn btn-add-cart" onclick="cart.additem(3)">
+                                            <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--product 4-->
+                    <div class="col-md-6 col-xl-3 col-lg-4 mb-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative overflow-hidden">
+                                <img src="luxuries/Watch.jpg" class="card-img" alt="A watch">
+                                <div class="position-absolute top-0 end-0 p-2">
+                                    <span class="badge bg-danger">New</span>
+                                </div>
+                                <div class="position-absolute top-0 start-0 p-2">
+                                    <button class="btn btn-wishlist-btn" onclick="wishlist.toggle(4, this)">
+                                        <i class="fa fa-heart-o" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <a href="#" class="product-title text-decoration-none">Watch</a>
+                                    </h5>
+                                    <p class="product-description text-muted">Stay updated with our latest watch model.</p>
+                                    <div class="product-rating mb-2">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>                                        
+                                        <small class="text-muted">(6.0)</small>
+                                    </div>
+                                    <div class="product-price">Ksh.594</div>
+                                    <div class="mt-auto">
+                                        <button class="btn btn-add-cart" onclick="cart.additem(4)">
+                                            <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--product 5-->
+                    <div class="col-md-6 col-xl-3 col-lg-4 mb-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative overflow-hidden">
+                                <img src="home accessories/Water dispenser.jpg" class="card-img" alt="A water dispenser">
+                                <div class="position-absolute top-0 end-0 p-2">
+                                    <span class="badge bg-danger">New</span>
+                                </div>
+                                <div class="position-absolute top-0 start-0 p-2">
+                                    <button class="btn btn-wishlist-btn" onclick="wishlist.toggle(5, this)">
+                                        <i class="fa fa-heart-o" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <a href="#" class="product-title text-decoration-none">Water Dispenser</a>
+                                    </h5>
+                                    <p class="product-description text-muted">Stay hydrated with our efficient water dispenser.</p>
+                                    <div class="product-rating mb-2">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-half" aria-hidden="true"></i>
+                                        <small class="text-muted">(4.5)</small>
+                                    </div>
+                                    <div class="product-price">Ksh.2,299</div>
+                                    <div class="mt-auto">
+                                        <button class="btn btn-add-cart" onclick="cart.additem(5)">
+                                            <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!--product 6-->
+                    <div class="col-md-6 col-xl-3 col-lg-4 mb-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative overflow-hidden">
+                                <img src="clothings/Hard khaki trousers.jpg" class="card-img" alt="A Fridge">
+                                <div class="position-absolute top-0 end-0 p-2">
+                                    <span class="badge bg-danger">New</span>
+                                </div>
+                                <div class="position-absolute top-0 start-0 p-2">
+                                    <button class="btn btn-wishlist-btn" onclick="wishlist.toggle(6, this)">
+                                        <i class="fa fa-heart-o" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <a href="#" class="product-title text-decoration-none">Khaki Trouser</a>
+                                    </h5>
+                                    <p class="product-description text-muted">Stay comfortable and stylish with our premium khaki trousers</p>
+                                    <div class="product-rating mb-2">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <small class="text-muted">(5.0)</small>
+                                    </div>
+                                    <div class="product-price">Ksh.699</div>
+                                    <div class="mt-auto">
+                                        <button class="btn btn-add-cart" onclick="cart.additem(6)">
+                                            <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                      <!--product 7-->
+                    <div class="col-md-6 col-xl-3 col-lg-4 mb-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative overflow-hidden">
+                                <img src="home accessories/Fluffy Carpets.jpg" class="card-img" alt="A Fridge">
+                                <div class="position-absolute top-0 end-0 p-2">
+                                    <span class="badge bg-danger">New</span>
+                                </div>
+                                <div class="position-absolute top-0 start-0 p-2">
+                                    <button class="btn btn-wishlist-btn" onclick="wishlist.toggle(7, this)">
+                                        <i class="fa fa-heart-o" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <a href="#" class="product-title text-decoration-none">Fluffy carpets</a>
+                                    </h5>
+                                    <p class="product-description text-muted">Keep your floors cozy and stylish with our fluffy carpets.</p>
+                                    <div class="product-rating mb-2">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-half" aria-hidden="true"></i>
+                                        <small class="text-muted">(4.5)</small>
+                                    </div>
+                                    <div class="product-price">Ksh.2,499</div>
+                                    <div class="mt-auto">
+                                        <button class="btn btn-add-cart" onclick="cart.additem(7)">
+                                            <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+                    <!--product 9-->
+                    <div class="col-md-6 col-xl-3 col-lg-4 mb-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative overflow-hidden">
+                                <img src="electronis/Microwave.jpg" class="card-img" alt="A Fridge">
+                                <div class="position-absolute top-0 end-0 p-2">
+                                    <span class="badge bg-danger">New</span>
+                                </div>
+                                <div class="position-absolute top-0 start-0 p-2">
+                                    <button class="btn btn-wishlist-btn" onclick="wishlist.toggle(9, this)">
+                                        <i class="fa fa-heart-o" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <a href="#" class="product-title text-decoration-none">Microwave Oven</a>
+                                    </h5>
+                                    <p class="product-description text-muted">Heat up your meals quickly and efficiently with our powerful microwave oven.</p>
+                                    <div class="product-rating mb-2">
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star" aria-hidden="true"></i>
+                                        <i class="fa fa-star-half" aria-hidden="true"></i>
+                                        <small class="text-muted">(4.5)</small>
+                                    </div>
+                                    <div class="product-price">Ksh.8,999</div>
+                                    <div class="mt-auto">
+                                        <button class="btn btn-add-cart" onclick="cart.additem(9)">
+                                            <i class="fa fa-shopping-cart" aria-hidden="true"></i> Add to Cart
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="products.html">
+                        <button class="btn btn-outline-primary btn-lg">View All Products</button>
+                    </a>
+                </div>
+            </div>
+         </section>
+        <!--end of featured products-->
+
+  
+
+        <!--footer-->
+        <footer class="bg-dark text-white py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h5>Shop hub</h5>
+                        <p>Your one-stop shop for all your needs. Quality products, unbeatable prices, and exceptional service.</p>
+                        <div class="mt-3 media-icons">
+                            <a href="#" class="text-white text-decoration-none me-2"><i class="fa fa-facebook-f"></i></a>
+                            <a href="#" class="text-white text-decoration-none me-2"><i class="fa fa-twitter"></i></a>
+                            <a href="#" class="text-white text-decoration-none me-2"><i class="fa fa-instagram"></i></a>
+                            <a href="#" class="text-white text-decoration-none me-2"><i class="fa fa-youtube"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Shop</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                            <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h5>Contact Us</h5>
+                        <p><i class="fa fa-map-marker" aria-hidden="true"></i> 123 Main Street, Nairobi, Kenya</p>
+                        <p><i class="fa fa-phone" aria-hidden="true"></i> +254 712 345 678</p>
+                        <p><i class="fa fa-envelope" aria-hidden="true"></i>info@shophub.com</p>
+                        <div class="mt-3">
+                            <span>© 2026 Shop hub. All rights reserved.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
